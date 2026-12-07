@@ -27,7 +27,7 @@ Each repo is named after a London landmark that fits its purpose.
 
 ---
 
-#### [Temple Bar](https://github.com/londontypescript/temple-bar) <a href="https://github.com/londontypescript/temple-bar/milestone/8"><img align="right" src="https://img.shields.io/github/milestones/progress/londontypescript/temple-bar/8" alt="Current milestone progress"></a>
+#### [Temple Bar](https://github.com/londontypescript/temple-bar) <a href="https://github.com/londontypescript/temple-bar/milestone/9"><img align="right" src="https://img.shields.io/github/milestones/progress/londontypescript/temple-bar/9" alt="Current milestone progress"></a>
 
 Temple Bar is the foundation every London TypeScript repo runs on, its own development included. It helps prevent agentic drift through enforcement rather than prose: git hooks, a quality gate and GitHub rules refuse what an agent may never do. A judge stops agents changing those rules. It also sets one workflow, from plan to pull request, that any TypeScript project on GitHub using pnpm can adopt.
 
